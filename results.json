@@ -1,0 +1,263 @@
+{
+  "gamma": 0.95,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "q_steps": 100000,
+  "sweep_episodes": 30,
+  "value_iteration_sweeps": "386 sweeps",
+  "lecture_shop": [
+    {
+      "route": "order-up-to sweep",
+      "runs": 10,
+      "score_mean": 8460.22099447514,
+      "score_sd": 0.0,
+      "score_min": 8460.22099447514,
+      "score_max": 8460.22099447514,
+      "regret_mean": 0.0,
+      "env_steps": 33000,
+      "backups": 0,
+      "seconds_per_run": 0.18723284570005488
+    },
+    {
+      "route": "value iteration",
+      "runs": 1,
+      "score_mean": 8460.22099447514,
+      "score_sd": 0.0,
+      "score_min": 8460.22099447514,
+      "score_max": 8460.22099447514,
+      "regret_mean": 0.0,
+      "env_steps": 0,
+      "backups": 25476,
+      "seconds_per_run": 0.004176374997769017
+    },
+    {
+      "route": "Q-learning",
+      "runs": 10,
+      "score_mean": 8421.016618295971,
+      "score_sd": 41.49191917799876,
+      "score_min": 8341.479981836073,
+      "score_max": 8460.22099447514,
+      "regret_mean": 39.20437617916832,
+      "env_steps": 100000,
+      "backups": 100000,
+      "seconds_per_run": 0.943997720799598
+    }
+  ],
+  "shop_settings": {
+    "capacity": 10,
+    "price": 500,
+    "unit_cost": 300,
+    "holding_cost": 40,
+    "shortage_cost": 100,
+    "demand_probs": [
+      0.1,
+      0.2,
+      0.25,
+      0.2,
+      0.12,
+      0.08,
+      0.05
+    ],
+    "start_stock": 5,
+    "horizon": 100,
+    "order_fixed_cost": 0
+  },
+  "fee_scan": [
+    {
+      "fee": 0,
+      "optimum": 8460.22099447514,
+      "best_target": 4,
+      "best_target_score": 8460.22099447514,
+      "target_regret": 0.0,
+      "optimal_rule": "order up to 4 when stock <= 3"
+    },
+    {
+      "fee": 50,
+      "optimum": 7670.060597216206,
+      "best_target": 4,
+      "best_target_score": 7615.7182320442,
+      "target_regret": 54.342365172005884,
+      "optimal_rule": "order up to 5 when stock <= 2"
+    },
+    {
+      "fee": 100,
+      "optimum": 7123.273024627363,
+      "best_target": 4,
+      "best_target_score": 6771.21546961326,
+      "target_regret": 352.05755501410295,
+      "optimal_rule": "order up to 5 when stock <= 2"
+    },
+    {
+      "fee": 200,
+      "optimum": 6065.478214693591,
+      "best_target": 4,
+      "best_target_score": 5082.209944751378,
+      "target_regret": 983.268269942213,
+      "optimal_rule": "order up to 6 when stock <= 2"
+    },
+    {
+      "fee": 300,
+      "optimum": 5289.435260681752,
+      "best_target": 4,
+      "best_target_score": 3393.204419889504,
+      "target_regret": 1896.2308407922478,
+      "optimal_rule": "order up to 6 when stock <= 1"
+    },
+    {
+      "fee": 400,
+      "optimum": 4568.696984707986,
+      "best_target": 4,
+      "best_target_score": 1704.1988950276254,
+      "target_regret": 2864.498089680361,
+      "optimal_rule": "order up to 7 when stock <= 1"
+    }
+  ],
+  "equal_day_checks": [
+    {
+      "days": 2200,
+      "q_mean": 475.6335652032229,
+      "q_sd": 313.74548083074745,
+      "q_worst": 1121.0746454293067,
+      "sweep_mean": 1973.0438257438673,
+      "sweep_sd": 177.43715513572852,
+      "sweep_worst": 2434.1562704189378,
+      "gain_mean": 1497.4102605406445,
+      "gain_sd": 378.3430331564246
+    },
+    {
+      "days": 9900,
+      "q_mean": 102.3478624994842,
+      "q_sd": 65.70862166701706,
+      "q_worst": 201.40944440716612,
+      "sweep_mean": 1919.2512827811981,
+      "sweep_sd": 72.79702942886033,
+      "sweep_worst": 2126.435260681753,
+      "gain_mean": 1816.903420281714,
+      "gain_sd": 99.12961845840466
+    },
+    {
+      "days": 29700,
+      "q_mean": 99.68032811907078,
+      "q_sd": 75.11136731772284,
+      "q_worst": 235.74259229553263,
+      "sweep_mean": 1896.2308407922476,
+      "sweep_sd": 2.396728981215028e-13,
+      "sweep_worst": 1896.2308407922478,
+      "gain_mean": 1796.5505126731769,
+      "gain_sd": 75.11136731772285
+    },
+    {
+      "days": 99000,
+      "q_mean": 42.84103231472663,
+      "q_sd": 65.58760961940303,
+      "q_worst": 163.46376108747063,
+      "sweep_mean": 1896.2308407922476,
+      "sweep_sd": 2.396728981215028e-13,
+      "sweep_worst": 1896.2308407922478,
+      "gain_mean": 1853.389808477521,
+      "gain_sd": 65.58760961940303
+    }
+  ],
+  "fixed_cost": 300,
+  "fixed_cost_shop": [
+    {
+      "route": "order-up-to sweep",
+      "runs": 10,
+      "score_mean": 3393.204419889504,
+      "score_sd": 0.0,
+      "score_min": 3393.204419889504,
+      "score_max": 3393.204419889504,
+      "regret_mean": 1896.2308407922478,
+      "env_steps": 33000,
+      "backups": 0,
+      "seconds_per_run": 0.18493160829966654
+    },
+    {
+      "route": "value iteration",
+      "runs": 1,
+      "score_mean": 5289.435260681752,
+      "score_sd": 0.0,
+      "score_min": 5289.435260681752,
+      "score_max": 5289.435260681752,
+      "regret_mean": 0.0,
+      "env_steps": 0,
+      "backups": 24618,
+      "seconds_per_run": 0.008267667002655799
+    },
+    {
+      "route": "Q-learning",
+      "runs": 10,
+      "score_mean": 5254.988434931418,
+      "score_sd": 51.0833395061693,
+      "score_min": 5125.971499594281,
+      "score_max": 5289.435260681752,
+      "regret_mean": 34.44682575033403,
+      "env_steps": 100000,
+      "backups": 100000,
+      "seconds_per_run": 0.9382437042004312
+    }
+  ],
+  "budgets": [
+    {
+      "days": 1000,
+      "q_regret_mean": 749.3842514334322,
+      "q_regret_sd": 438.8768568188521,
+      "q_regret_max": 1506.3843583873413,
+      "sweep_episodes": 2,
+      "sweep_days": 2200,
+      "sweep_regret_mean": 1973.0438257438673,
+      "sweep_regret_max": 2434.1562704189378
+    },
+    {
+      "days": 3000,
+      "q_regret_mean": 367.8856593684627,
+      "q_regret_sd": 322.0436180141584,
+      "q_regret_max": 1122.513014487461,
+      "sweep_episodes": 2,
+      "sweep_days": 2200,
+      "sweep_regret_mean": 1973.0438257438673,
+      "sweep_regret_max": 2434.1562704189378
+    },
+    {
+      "days": 10000,
+      "q_regret_mean": 302.4635523454955,
+      "q_regret_sd": 336.9821728889427,
+      "q_regret_max": 958.3059084191073,
+      "sweep_episodes": 9,
+      "sweep_days": 9900,
+      "sweep_regret_mean": 1919.2512827811981,
+      "sweep_regret_max": 2126.435260681753
+    },
+    {
+      "days": 30000,
+      "q_regret_mean": 79.22627915987869,
+      "q_regret_sd": 60.056785194175234,
+      "q_regret_max": 194.81869736702174,
+      "sweep_episodes": 27,
+      "sweep_days": 29700,
+      "sweep_regret_mean": 1896.2308407922476,
+      "sweep_regret_max": 1896.2308407922478
+    },
+    {
+      "days": 100000,
+      "q_regret_mean": 34.44682575033439,
+      "q_regret_sd": 51.0833395061693,
+      "q_regret_max": 163.46376108747063,
+      "sweep_episodes": 90,
+      "sweep_days": 99000,
+      "sweep_regret_mean": 1896.2308407922476,
+      "sweep_regret_max": 1896.2308407922478
+    }
+  ],
+  "q_learning_step_rule": "alpha / (1 + n / half_life), alpha = 0.5, half_life = 50, epsilon = 0.2"
+}
